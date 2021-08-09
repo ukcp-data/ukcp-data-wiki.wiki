@@ -9,4 +9,4 @@ Welcome to the ukcp-data wiki!
 
 [GCM Processes and Data Availability](https://github.com/ukcp-data/ukcp-data-wiki/wiki/GCM-Processes-and-Data-Availability)
 
-[Regional Global Warming Levels Processes and Data Availability](https://github.com/ukcp-data/ukcp-data-wiki/wiki/Regional-Global-Warming-Levels-Processes-and-Data-Availability.md)
+[Regional Global Warming Levels Processes and Data Availability](https://github.com/ukcp-data/ukcp-data-wiki/wiki/Regional-Global-Warming-Levels-Processes-and-Data-Availability)
